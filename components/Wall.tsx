@@ -9,7 +9,7 @@ interface WallProps {
 
 const Wall: React.FC<WallProps> = ({ onSelectTask, activeTaskId }) => {
   const [tasks, setTasks] = useState<Task[]>([
-    { id: '1', text: 'Define the Facemash ranking algorithm', completed: false, createdAt: Date.now() },
+    { id: '1', text: 'smash the laptop on the desk', completed: false, createdAt: Date.now() },
     { id: '2', text: 'Hack Kirkland House servers', completed: true, createdAt: Date.now() - 3600000 },
   ]);
   const [newTask, setNewTask] = useState('');
