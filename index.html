@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheFacebook | [Wired In]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: Verdana, Arial, Helvetica, sans-serif;
+            background-color: #FFFFFF;
+            color: #000000;
+        }
+        .facebook-blue { background-color: #3B5998; }
+        .facebook-border { border-color: #D8DFEA; }
+        .facebook-bg-light { background-color: #F7F7F7; }
+        .facebook-text-blue { color: #3B5998; }
+        
+        /* 2004 aesthetic scrollbar */
+        ::-webkit-scrollbar { width: 12px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #3B5998; border: 2px solid #f1f1f1; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body class="bg-white">
+    <div id="root"></div>
+   
+    <script type="module" src="/index.tsx"></script>
+    <script>
+       
+        document.addEventListener('contextmenu', event => event.preventDefault());
+      
+        document.onkeydown = function(e) {
+            if(e.keyCode == 123) return false; // F12
+            if(e.ctrlKey && e.shiftKey && e.keyCode == 73) return false; // Ctrl+Shift+I
+            if(e.ctrlKey && e.shiftKey && e.keyCode == 74) return false; // Ctrl+Shift+J
+            if(e.ctrlKey && e.keyCode == 85) return false; // Ctrl+U
+        }
+
+  
+        const styleTitle = "color: #3B5998; font-size: 30px; font-weight: bold; font-family: sans-serif;";
+        const styleBody = "color: #000; font-size: 14px; font-family: monospace;";
+        console.log("%c TheFacebook Internal Console", styleTitle);
+        console.log("%c unauthorized access attempt logged. IP address tracing...", styleBody);
+    </script>
+</body>
+</html>
